@@ -26,10 +26,10 @@ export default function Footer() {
               className="h-12 sm:h-14 w-auto object-contain shrink-0"
             />
             <div>
-              <h3 className="text-white text-base sm:text-lg font-bold">
-                The Medical Trust of the Seventh-day Adventists
+              <h3 className="text-white text-lg sm:text-xl lg:text-2xl font-bold tracking-tight leading-snug">
+                Medical Trust of the Seventh-day Adventists
               </h3>
-              <p className="text-xs sm:text-sm text-slate-400">
+              <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
                 Adventist Health India
               </p>
             </div>
@@ -76,8 +76,8 @@ export default function Footer() {
           <h4 className="text-white text-sm font-bold uppercase tracking-wider">
             Wholistic Health Heritage
           </h4>
-          <p className="text-slate-400 leading-relaxed text-xs">
-            The Medical Trust of the Seventh-day Adventists is an affiliate of the worldwide Seventh-day Adventist Church, carrying forward the compassionate healing ministry inspired by Jesus Christ and pioneering medical workers since 1866.
+          <p className="text-slate-400 leading-relaxed text-xs sm:text-[13px]">
+            <strong className="text-white font-semibold text-sm sm:text-[15px]">Medical Trust of the Seventh-day Adventists</strong> is an affiliate of the worldwide Seventh-day Adventist Church, carrying forward the compassionate healing ministry inspired by Jesus Christ and pioneering medical workers since 1866.
           </p>
         </div>
 
@@ -165,7 +165,7 @@ export default function Footer() {
       <div className="border-t border-navy-900 bg-navy-950 py-6 px-4 sm:px-6 lg:px-8 text-xs text-slate-400">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p>
-            © {new Date().getFullYear()} The Medical Trust of the Seventh-day Adventists. All rights reserved. Registered Public Charitable Trust No. 515 of 1999.
+            © {new Date().getFullYear()} <span className="font-semibold text-slate-200 text-[13px] sm:text-sm">Medical Trust of the Seventh-day Adventists</span>. All rights reserved. Registered Public Charitable Trust No. 515 of 1999.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <span>

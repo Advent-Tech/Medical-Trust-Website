@@ -62,7 +62,7 @@ export default function MissionVisionValuesSection() {
                 Wholistic Healthcare Across India
               </h3>
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-light italic">
-                "The Mission of the Medical Trust of Seventh Day Adventists is, to establish, operate and support institutions across the country in providing wholistic healthcare facility by committed and inspired personnel."
+                "The Mission of the <strong className="font-semibold text-navy-950 not-italic text-[17px] sm:text-[19px]">Medical Trust of the Seventh-day Adventists</strong> is, to establish, operate and support institutions across the country in providing wholistic healthcare facility by committed and inspired personnel."
               </p>
             </div>
           </div>

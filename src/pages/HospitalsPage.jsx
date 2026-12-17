@@ -20,7 +20,7 @@ export default function HospitalsPage() {
             Our 10 Medical Trust Hospitals Across India
           </h1>
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-            Directly operated by The Medical Trust of the Seventh-day Adventists. Search by name, city, or filter by geographical region to view facility details and get directions.
+            Directly operated by <strong className="text-white font-bold text-base sm:text-lg">Medical Trust of the Seventh-day Adventists</strong>. Search by name, city, or filter by geographical region to view facility details and get directions.
           </p>
         </div>
       </div>

@@ -138,8 +138,8 @@ export default function ContactSection({ isStandalonePage = false }) {
               </div>
 
               <div className="text-xs text-slate-600 space-y-3 leading-relaxed">
-                <p className="font-bold text-navy-900 text-sm">
-                  The Medical Trust of the Seventh-day Adventists
+                <p className="font-bold text-navy-900 text-base sm:text-lg lg:text-[19px] leading-snug">
+                  Medical Trust of the Seventh-day Adventists
                 </p>
                 
                 <p className="flex items-start gap-2">

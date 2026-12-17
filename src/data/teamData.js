@@ -4,7 +4,7 @@
  */
 
 export const TRUST_DETAILS = {
-  name: "The Medical Trust of the Seventh-day Adventists",
+  name: "Medical Trust of the Seventh-day Adventists",
   publicBrand: "Adventist Health India",
   registrationNo: "Registration No. 515 of 1999",
   trustType: "Public Charitable Trust",
@@ -21,7 +21,7 @@ export const TRUST_DETAILS = {
   },
   registeredOffice: {
     title: "Registered Office",
-    entity: "The Medical Trust of the Seventh-day Adventists",
+    entity: "Medical Trust of the Seventh-day Adventists",
     address: "AA148, 3rd Avenue, Annanagar, Chennai – 600 040, Tamil Nadu, India",
     phone: "+91-04344-263800"
   }
@@ -32,7 +32,7 @@ export const LEADERSHIP_TEAM = [
     id: "john-victor-chinta",
     name: "John Victor Chinta",
     role: "Chairman",
-    organization: "The Medical Trust of the Seventh-day Adventists",
+    organization: "Medical Trust of the Seventh-day Adventists",
     image: "/assets/aistudio/WhatsApp_Image_2026-12-08_at_11.21.45_AM__2__040dca47.jpeg",
     bio: "Guiding the strategic vision and spiritual mission of Adventist healthcare across the Southern Asia Division.",
     category: "Officer"
@@ -41,7 +41,7 @@ export const LEADERSHIP_TEAM = [
     id: "alamgir-khan",
     name: "Alamgir Khan",
     role: "Secretary",
-    organization: "The Medical Trust of the Seventh-day Adventists",
+    organization: "Medical Trust of the Seventh-day Adventists",
     image: "/assets/aistudio/WhatsApp_Image_2026-12-08_at_11.21.44_AM_1a205b37.jpeg",
     bio: "Overseeing institutional administration, secretarial affairs, and coordinating operations across all Trust hospitals.",
     category: "Officer"
@@ -50,7 +50,7 @@ export const LEADERSHIP_TEAM = [
     id: "edward-prasad-pilli",
     name: "Edward Prasad Pilli",
     role: "Treasurer",
-    organization: "The Medical Trust of the Seventh-day Adventists",
+    organization: "Medical Trust of the Seventh-day Adventists",
     image: "/images/leader-edward-prasad.jpeg",
     bio: "Managing financial stewardship, fiscal governance, resource allocation, and accountability for trust institutions.",
     category: "Officer"
@@ -59,7 +59,7 @@ export const LEADERSHIP_TEAM = [
     id: "sonia-ann-khan",
     name: "Sonia Ann Khan",
     role: "Office Administrative Assistant",
-    organization: "The Medical Trust of the Seventh-day Adventists",
+    organization: "Medical Trust of the Seventh-day Adventists",
     image: "/assets/aistudio/WhatsApp_Image_2026-12-08_at_11.21.45_AM_c078dc34.jpeg",
     bio: "Coordinating central executive communications, institutional documentation, and office administrative liaison.",
     category: "Office Staff"
@@ -68,7 +68,7 @@ export const LEADERSHIP_TEAM = [
     id: "ravindra-babu-g",
     name: "Ravindra Babu G",
     role: "Chief Accountant",
-    organization: "The Medical Trust of the Seventh-day Adventists",
+    organization: "Medical Trust of the Seventh-day Adventists",
     image: "/assets/aistudio/WhatsApp_Image_2026-12-08_at_11.21.45_AM__1__0e804f9d.jpeg",
     bio: "Heading institutional accounting, audits, regulatory filings, and financial records for the Medical Trust.",
     category: "Office Staff"

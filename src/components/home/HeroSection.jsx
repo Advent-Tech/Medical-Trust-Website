@@ -26,8 +26,8 @@ export default function HeroSection() {
           <div className="lg:col-span-8 space-y-6 text-left">
             
             {/* Division & Trust Identity Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-900/90 border border-health-400/40 text-health-200 text-xs font-semibold tracking-wide shadow-sm backdrop-blur-sm">
-              <span className="w-2 h-2 rounded-full bg-sdaGreen-400 animate-pulse" />
+            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-2xl sm:rounded-full bg-navy-900/90 border border-health-400/40 text-health-100 text-sm sm:text-base lg:text-[17px] font-bold tracking-wide leading-snug shadow-sm backdrop-blur-sm">
+              <span className="w-2.5 h-2.5 rounded-full bg-sdaGreen-400 animate-pulse shrink-0" />
               <span>Medical Trust of the Seventh-day Adventists (Adventist Health India)</span>
             </div>
 

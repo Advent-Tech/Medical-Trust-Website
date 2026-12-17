@@ -303,7 +303,7 @@ export default function HospitalDetailPage() {
                 <ShieldCheck className="w-5 h-5 text-sdaGreen-600 shrink-0 mt-0.5" />
                 <div>
                   <strong className="text-navy-900 block mb-0.5">Medical Trust Governance</strong>
-                  Directly owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division, through The Medical Trust of the Seventh-day Adventists (Public Charitable Trust Reg. No. 515 of 1999).
+                  Directly owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division, through <strong className="text-navy-900 font-bold text-[13px] sm:text-sm">Medical Trust of the Seventh-day Adventists</strong> (Public Charitable Trust Reg. No. 515 of 1999).
                 </div>
               </div>
             </div>

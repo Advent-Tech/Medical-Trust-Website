@@ -50,10 +50,10 @@ export default function Header() {
         <div className="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3">
           
           {/* Left: Organization */}
-          <div className="flex items-center flex-wrap gap-x-4 gap-y-1 text-[11px] sm:text-xs">
-            <span className="flex items-center gap-1.5 text-slate-200 font-medium">
-              <span className="w-2 h-2 rounded-full bg-sdaGreen-500 animate-pulse" />
-              Medical Trust of the Seventh-day Adventists
+          <div className="flex items-center flex-wrap gap-x-4 gap-y-1">
+            <span className="flex items-center gap-2 text-white text-sm sm:text-[15px] lg:text-base font-bold tracking-tight leading-snug">
+              <span className="w-2 h-2 rounded-full bg-sdaGreen-500 animate-pulse shrink-0" />
+              <span>Medical Trust of the Seventh-day Adventists</span>
             </span>
           </div>
 
@@ -88,7 +88,7 @@ export default function Header() {
           <Link to="/" className="flex items-center group shrink-0 py-0.5">
             <img 
               src="/images/logo.jpeg" 
-              alt="Adventist Health India - The Medical Trust of the Seventh-day Adventists" 
+              alt="Adventist Health India - Medical Trust of the Seventh-day Adventists" 
               className="h-11 sm:h-12 lg:h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
             />
           </Link>

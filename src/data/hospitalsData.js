@@ -1,6 +1,6 @@
 /**
  * Official Medical Trust Facilities Data
- * Source: The Medical Trust of the Seventh-day Adventists (project-reference documents)
+ * Source: Medical Trust of the Seventh-day Adventists (project-reference documents)
  * Exactly 10 Hospitals operated directly by the Medical Trust, plus 1 College of Nursing.
  */
 

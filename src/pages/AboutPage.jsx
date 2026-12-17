@@ -45,7 +45,7 @@ export default function AboutPage() {
     {
       year: "1999",
       title: "Incorporation of The Medical Trust (Reg. 515 of 1999)",
-      desc: "The Medical Trust of the Seventh-day Adventists was constituted as a registered Public Charitable Trust under the Southern Asia Division to govern and coordinate institutions nationally."
+      desc: (<><strong className="font-semibold text-navy-900 text-[13px] sm:text-sm">Medical Trust of the Seventh-day Adventists</strong> was constituted as a registered Public Charitable Trust under the Southern Asia Division to govern and coordinate institutions nationally.</>)
     },
     {
       year: "Present",
@@ -115,7 +115,7 @@ export default function AboutPage() {
               </p>
 
               <p>
-                Today, the Southern Asia Division of SDA operates 13 hospitals across the country through two managing trusts: <strong className="text-navy-900">METAS</strong> and <strong className="text-navy-900">The Medical Trust of the Seventh-day Adventists</strong>. The Medical Trust directly operates 10 hospitals and 1 College of Nursing.
+                Today, the Southern Asia Division of SDA operates 13 hospitals across the country through two managing trusts: <strong className="text-navy-900">METAS</strong> and <strong className="text-navy-900 font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>. The Medical Trust directly operates 10 hospitals and 1 College of Nursing.
               </p>
             </div>
 
@@ -165,7 +165,7 @@ export default function AboutPage() {
               </span>
               <h3 className="text-2xl font-bold text-white">Wholistic Healthcare Across India</h3>
               <p className="text-base text-slate-200 font-light italic leading-relaxed">
-                "The Mission of the Medical Trust of Seventh Day Adventists is, to establish, operate and support institutions across the country in providing wholistic healthcare facility by committed and inspired personnel."
+                "The Mission of the <strong className="font-semibold text-white not-italic text-[17px] sm:text-lg">Medical Trust of the Seventh-day Adventists</strong> is, to establish, operate and support institutions across the country in providing wholistic healthcare facility by committed and inspired personnel."
               </p>
             </div>
           </div>
@@ -225,10 +225,10 @@ export default function AboutPage() {
             </h3>
             <p className="text-sm text-slate-300 leading-relaxed">
               The Medical Trust is a public charitable trust bearing <strong className="text-white underline decoration-health-400 underline-offset-4">Registration No. 515 of 1999</strong>. 
-              This institution is owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division through its legally constituted agency, <strong>The Medical Trust of the Seventh-day Adventists</strong>.
+              This institution is owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division through its legally constituted agency, <strong className="text-white font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>.
             </p>
             <p className="text-sm text-slate-300 leading-relaxed">
-              Management of this institution is entrusted to a <strong>Board of Trustees / Management</strong> which carries out its responsibilities in harmony with the policies of the General Conference of Seventh-day Adventists, Southern Asia Division and the coordinating role of the Medical Trust of the Seventh-day Adventists.
+              Management of this institution is entrusted to a <strong>Board of Trustees / Management</strong> which carries out its responsibilities in harmony with the policies of the General Conference of Seventh-day Adventists, Southern Asia Division and the coordinating role of <strong className="text-white font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>.
             </p>
           </div>
 
@@ -255,7 +255,7 @@ export default function AboutPage() {
                         {officer.role}
                       </span>
                       <h4 className="text-base font-bold text-navy-900 mt-1">{officer.name}</h4>
-                      <p className="text-[11px] text-slate-500">{officer.organization}</p>
+                      <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1 leading-snug">{officer.organization}</p>
                     </div>
                     <p className="text-xs text-slate-600 text-center leading-relaxed">
                       {officer.bio}

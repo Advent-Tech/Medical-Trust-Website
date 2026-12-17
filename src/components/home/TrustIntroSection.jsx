@@ -24,7 +24,7 @@ export default function TrustIntroSection() {
           <div className="lg:col-span-7 space-y-5 text-slate-600 text-base leading-relaxed">
             
             <p>
-              <strong className="text-navy-900 font-semibold">The Medical Trust of the Seventh-day Adventists (Adventist Health India)</strong> is an affiliate of the worldwide Seventh-day Adventist Church, which operates more than 700 healthcare institutions globally.
+              <strong className="text-navy-900 font-bold text-[17px] sm:text-lg leading-snug">Medical Trust of the Seventh-day Adventists</strong> <span className="font-semibold text-navy-900">(Adventist Health India)</span> is an affiliate of the worldwide Seventh-day Adventist Church, which operates more than 700 healthcare institutions globally.
             </p>
 
             <p>
@@ -40,7 +40,7 @@ export default function TrustIntroSection() {
             </p>
 
             <p>
-              Over the decades, these institutions have stood firm, overcoming financial constraints to provide compassionate, high-quality healthcare. Today, the Southern Asia Division of SDA operates 13 hospitals across the country through two managing trusts: <span className="font-semibold text-navy-900">METAS</span> and <span className="font-semibold text-navy-900">The Medical Trust of the Seventh-day Adventists</span>.
+              Over the decades, these institutions have stood firm, overcoming financial constraints to provide compassionate, high-quality healthcare. Today, the Southern Asia Division of SDA operates 13 hospitals across the country through two managing trusts: <span className="font-semibold text-navy-900">METAS</span> and <strong className="font-bold text-navy-900 text-[17px] sm:text-lg">Medical Trust of the Seventh-day Adventists</strong>.
             </p>
 
             {/* Direct Trust Breakdown */}

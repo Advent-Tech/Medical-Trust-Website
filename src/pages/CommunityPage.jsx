@@ -85,7 +85,7 @@ export default function CommunityPage() {
               When missionary doctors arrived in India in the early part of the 1900s, they sought out the most remote and underserved regions. Rather than clustering only in major commercial metropolises, Adventist health pioneers built dispensaries and clinics in hills, agrarian villages, and tribal frontiers.
             </p>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Today, that commitment is carried forward by The Medical Trust of the Seventh-day Adventists. In every state where we operate, our medical staff partner with local communities to provide compassionate healthcare without discrimination.
+              Today, that commitment is carried forward by <strong className="text-navy-900 font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>. In every state where we operate, our medical staff partner with local communities to provide compassionate healthcare without discrimination.
             </p>
           </div>
         </div>

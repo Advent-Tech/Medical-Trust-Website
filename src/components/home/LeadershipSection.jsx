@@ -33,11 +33,11 @@ export default function LeadershipSection() {
               
               <p className="text-slate-600 text-sm leading-relaxed">
                 The Medical Trust is a public charitable trust bearing <strong className="text-navy-900 underline decoration-health-500 underline-offset-4">Registration No. 515 of 1999</strong>. 
-                This institution is owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division through its legally constituted agency, <strong>The Medical Trust of the Seventh-day Adventists</strong>.
+                This institution is owned and operated by the General Conference of Seventh-day Adventists, Southern Asia Division through its legally constituted agency, <strong className="text-navy-950 font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>.
               </p>
               
               <p className="text-slate-600 text-sm leading-relaxed">
-                Management of this institution is entrusted to a <strong>Board of Trustees / Management</strong> which carries out its responsibilities in harmony with the policies of the General Conference of Seventh-day Adventists, Southern Asia Division and the coordinating role of the Medical Trust of the Seventh-day Adventists.
+                Management of this institution is entrusted to a <strong>Board of Trustees / Management</strong> which carries out its responsibilities in harmony with the policies of the General Conference of Seventh-day Adventists, Southern Asia Division and the coordinating role of <strong className="text-navy-950 font-bold text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>.
               </p>
             </div>
 
@@ -47,7 +47,7 @@ export default function LeadershipSection() {
                 <span>Statutory Summary</span>
               </div>
               <div className="space-y-2 text-slate-300">
-                <p><strong>Entity:</strong> The Medical Trust of the Seventh-day Adventists</p>
+                <p><strong>Entity:</strong> <span className="text-white font-bold text-sm sm:text-[15px] leading-snug">Medical Trust of the Seventh-day Adventists</span></p>
                 <p><strong>Legal Status:</strong> Public Charitable Trust</p>
                 <p><strong>Reg. No:</strong> 515 of 1999</p>
                 <p><strong>Division:</strong> Southern Asia Division of SDA</p>
@@ -96,7 +96,7 @@ export default function LeadershipSection() {
                     <h4 className="text-lg font-bold text-navy-900 mt-2">
                       {officer.name}
                     </h4>
-                    <p className="text-xs text-slate-500 mt-1">
+                    <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5 leading-snug">
                       {officer.organization}
                     </p>
                   </div>

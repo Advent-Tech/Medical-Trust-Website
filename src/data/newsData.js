@@ -20,7 +20,7 @@ export const NEWS_STORIES = [
     content: `
       <p>In the rugged hills of Meghalaya, healthcare access has historically been constrained by steep topography and limited infrastructure. The Adventist Mission Hospital in Jengjal, West Garo Hills, has emerged as a beacon of clinical hope and compassionate service for thousands of villagers who previously had to travel several hours for emergency trauma and surgical care.</p>
       
-      <p>Operating under the Medical Trust of the Seventh-day Adventists, the facility has expanded its outpatient capacity and established dedicated maternal health units. In collaboration with local tribal councils and health officers, regular mobile medical clinics are conducted in surrounding frontier hamlets.</p>
+      <p>Operating under <strong class="font-semibold text-navy-900 text-[15px] sm:text-base">Medical Trust of the Seventh-day Adventists</strong>, the facility has expanded its outpatient capacity and established dedicated maternal health units. In collaboration with local tribal councils and health officers, regular mobile medical clinics are conducted in surrounding frontier hamlets.</p>
 
       <p>"Our objective is not merely treating acute sickness, but carrying forward the wholistic wellness model established in Battle Creek over 150 years ago," said a mission hospital director. "We provide compassionate care regardless of social or economic status."</p>
     `
